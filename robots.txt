@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://compari.exenova.dk/sitemap.xml
